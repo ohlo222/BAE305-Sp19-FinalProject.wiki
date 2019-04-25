@@ -13,7 +13,8 @@ Engineering drawings, code, and assembly instructions are complete and correct
 # Testing Description (1.5 pts)
 Could another test engineer replicate your tests?
 All test equipment specified (model numbers) and procedures fully described
-
+## Materials
+- Hamilton Beach Electric Kettle
 # Design Decision Discussion (2 pts)
 Could competent engineer build on top of your design with modifications to provide different capabilities?
 Design decisions are described completely. This is an excellent reference design for this type of system
