@@ -4,7 +4,7 @@
 # Summary (.5 pts)
 Is the summary of appropriate length? Does it describe the project and results?
 
-For the final project, we had to design and build a functional system that had a receiving signal and transmitted response of sorts. So, a teapot was designed that runs based on the input from a photo-resistor and a time code. The goal of this is that it would be able to run in the morning when the sunlight entered the kitchen, which would set off a pair of motors. These motors are what would push down the button to start heating up the water, just in time for the user to come down and fill their cup for their morning tea.
+For the final project, we had to design and build a functional system that had a receiving signal and transmitted response of sorts. So, a teapot was designed that runs based on the input from a photo-resistor and a time code. The goal of this is that it would be able to run in the morning when the sunlight entered the kitchen, the photo-resistor reads the light, which would set off a pair of motors. These motors are what would push down the button to start heating up the water, just in time for the user to come down and fill their cup for their morning tea.
 
 # Design Description (2 pts)
 Could technician build your design based on this documentation?
@@ -41,10 +41,8 @@ In order to push the lever down, both of the motors had to be moving at the same
 1) As following the code above,
 
 
-We had two separate models; TeaPot.01 and TeaPot.02 if you will. Our first model had all the physical properties made correctly to where the only thing that had to be altered was the code. For TeaPot.01 Our code had the issue of not being able to have the servo motors return to their start position. The motors would turn once and they didn't reset themselves after they were done turning the Tea Pot on. So, we moved onto TeaPot.02 to solving the issue for how to reset the motors to where they reset themselves and their position automatically. 
-
 ### Photoresistor
-With the purpose of this component being to only allow the system to run when sunlight hits the board, testing was required to find a threshold to differentiate the light waves.
+With the purpose of this component being to only allow the system to run when sunlight hits the board, testing was required to find a threshold to differentiate the light waves. The threshold we found in the serial monitor in Arduino for a darker setting was below the value 600, room light was around 640-770, and direct sunlight (or sunrise lighting) was above 800. We also found that if the photo-resistor was placed in the window where the sun could hit it best, the more accurate the readings are and the more likely the teapot would start 2 minutes after the official sunrise time.
 
 serial.print command 
 
@@ -57,10 +55,15 @@ Our design was fairly simple, and could definitely be replicated and improved up
 # Test Results Discussion (2 pts)
 Are the capabilities of the system described? Where would this design work? How well does it work? What are its limitations? What can it not do? (It is clear what the system can do, cannot do, and where it works best)
 
-This system is able to take the reading of a sun ray through the use of a photoresister and signal the motors to turn to push down the lever on the teapot, starting the brewing process. The system has been modified to only allow an action to be preformed once a light threshold has been met. This threshold differentiates between the 
+This system is able to take the reading of a sun ray through the use of a photoresistor and signal the motors to turn to push down the lever on the teapot, starting the brewing process. The system has been modified to only allow an action to be preformed once a light threshold has been met. This threshold differentiates between the 
 
 # Testing Results (1.5 pts)
 Were the test results described correctly? Were the proper tests performed to measure system capabilities?
 Proper tests were conducted and results clearly documented
+
+Here goes my best BS
+
+We conducted nearly 50 tests involving light sensitivity and motor position. For the lighting tests, we mainly used a light from our phone, room lighting, and used the window in my dorm room for the sunrise position. The conclusion we cam to was when the photoresistor read more than a value of 800, it initiated the motors to turn. For the motor position we had to try separate values, and the one position we came to was that the motors can turn around 120 degrees.
+
 honestly dont know if this is a section but lmk what you think. i just copied everything over from the rubric.
 
