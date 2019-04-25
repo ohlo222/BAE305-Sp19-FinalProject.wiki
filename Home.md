@@ -18,7 +18,7 @@ Engineering drawings, code, and assembly instructions are complete and correct
 
 1) 
 
-<img width="1000" alt="final-code1" src="https://user-images.githubusercontent.com/46691734/56775028-3a735080-6793-11e9-9506-3e0b6c2b0e24.PNG">
+<img width="1250" alt="final-code1" src="https://user-images.githubusercontent.com/46691734/56775028-3a735080-6793-11e9-9506-3e0b6c2b0e24.PNG">
 
 1) For the code, we used an if else statement to tell the Arduino if the photo resistor detected a value of 800 of greater to turn the servo motors on. Within that if statement, we used a counter to ensure the motors would only rotate once (rather than continuously pushing the button). We then set the delay to 18 hours so that the loop wouldn’t be ran again while it was still daylight outside. The else statement just told the motors to remain on low if the value was below 800, and it had a delay to check again every 5 minutes or so.
 *images of code*
