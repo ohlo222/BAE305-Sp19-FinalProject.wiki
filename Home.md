@@ -41,7 +41,12 @@ In order to push the lever down, both of the motors had to be moving at the same
 1) As following the code above,
 
 
-We had two separate models; TeaPot.01 and TeaPot.02 if you will. Our first model had all the physical properties made correctly to where the only thing that had to be altered was the code. For TeaPot.01 Our code had the issue of not being able to have the servo motors return to their start position. The motors would turn once and they didn't reset themselves after they were done turnnig the Tea Pot on. So, we moved onto TeaPot.02 to solving the issue for how to reset the motors to where they reset themselves and their position automatically. 
+We had two separate models; TeaPot.01 and TeaPot.02 if you will. Our first model had all the physical properties made correctly to where the only thing that had to be altered was the code. For TeaPot.01 Our code had the issue of not being able to have the servo motors return to their start position. The motors would turn once and they didn't reset themselves after they were done turning the Tea Pot on. So, we moved onto TeaPot.02 to solving the issue for how to reset the motors to where they reset themselves and their position automatically. 
+
+### Photoresistor
+With the purpose of this component being to only allow the system to run when sunlight hits the board, testing was required to find a threshold to differentiate the light waves.
+
+serial.print command 
 
 # Design Decision Discussion (2 pts)
 Could competent engineer build on top of your design with modifications to provide different capabilities?
@@ -52,7 +57,10 @@ Our design was fairly simple, and could definitely be replicated and improved up
 # Test Results Discussion (2 pts)
 Are the capabilities of the system described? Where would this design work? How well does it work? What are its limitations? What can it not do? (It is clear what the system can do, cannot do, and where it works best)
 
+This system is able to take the reading of a sun ray through the use of a photoresister and signal the motors to turn to push down the lever on the teapot, starting the brewing process. The system has been modified to only allow an action to be preformed once a light threshold has been met. This threshold differentiates between the 
+
 # Testing Results (1.5 pts)
 Were the test results described correctly? Were the proper tests performed to measure system capabilities?
 Proper tests were conducted and results clearly documented
+honestly dont know if this is a section but lmk what you think. i just copied everything over from the rubric.
 
