@@ -15,13 +15,18 @@ Could another test engineer replicate your tests?
 All test equipment specified (model numbers) and procedures fully described
 ## Materials
 - Hamilton Beach Electric Kettle
+- 2 Servo 55 Motors
+- Arduino and Breadboard
+- Toothpicks
 
-We had two separate models; TeaPot.01 and TeaPot.02 if you will. Our first model had all the physical properties made correctly to where the only thing that had to be altered was the code. For TeaPot.01 Our code had the issue of not being able to have the servo motors return to their start position. The motors would turn once and they didn't reset themselves after they were done turnnig the Tea Pot on. So, we moved onto TeaPot.02 to solve this issue for how to reset the motors themselves to where the coding did not have to be altered. 
+We had two separate models; TeaPot.01 and TeaPot.02 if you will. Our first model had all the physical properties made correctly to where the only thing that had to be altered was the code. For TeaPot.01 Our code had the issue of not being able to have the servo motors return to their start position. The motors would turn once and they didn't reset themselves after they were done turnnig the Tea Pot on. So, we moved onto TeaPot.02 to solving the issue for how to reset the motors to where they reset themselves and their position automatically. 
 
 # Design Decision Discussion (2 pts)
 
 Could competent engineer build on top of your design with modifications to provide different capabilities?
 Design decisions are described completely. This is an excellent reference design for this type of system
+
+Our design was fairly simple, and could definitely be replicated and improved upon. Some ways to do so would be to hotwire the electrical system that plugs into the wall, and attached a switch for a wireless starter that could be a remote of sorts.
 
 # Test Results Discussion (2 pts)
 Are the capabilities of the system described? Where would this design work? How well does it work? What are its limitations? What can it not do? (It is clear what the system can do, cannot do, and where it works best)
@@ -29,3 +34,4 @@ Are the capabilities of the system described? Where would this design work? How 
 # Testing Results (1.5 pts)
 Were the test results described correctly? Were the proper tests performed to measure system capabilities?
 Proper tests were conducted and results clearly documented
+
