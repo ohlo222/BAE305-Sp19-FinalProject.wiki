@@ -10,7 +10,8 @@ For the final project, we had to design and build a functional system that had a
 Could technician build your design based on this documentation?
 Engineering drawings, code, and assembly instructions are complete and correct
 
-** Project **
+![final-project](https://user-images.githubusercontent.com/46691734/56774721-f16ecc80-6791-11e9-96fe-205365251573.jpg)
+
 1) For our design, we used our Arduino, two servo motors, a photo resistor, wires and two toothpicks to make the project work. We first began by creating a code that would allow our Arduino to control the two servo motors, based on the input it received from our photo resistor. When the Arduino received the proper reading, it would tell the two servo motors to rotate 180 degrees one time before stopping. These servo motors were placed about 2-3 inches apart, facing each other, and we glued two toothpicks between the motors to connect them. They were located about 2 inches away from the teapot, which starts once the button on the bottom of the teapot is pressed down. When the servo motors turned, the toothpicks would press down the button on the teapot, prompting it to start.
 
 ![final-circuit](https://user-images.githubusercontent.com/46691734/56774563-3b0ae780-6791-11e9-8d40-30b18bd6a1cf.jpg)
