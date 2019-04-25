@@ -10,13 +10,24 @@ For the final project, we had to design and build a functional system that had a
 Could technician build your design based on this documentation?
 Engineering drawings, code, and assembly instructions are complete and correct
 
+** Project **
+1) 
+
+** Circuit Board **
+1) 
+
+** Code **
+1)
+
 # Testing Description (1.5 pts)
 Could another test engineer replicate your tests?
 All test equipment specified (model numbers) and procedures fully described
 ## Materials
-- Hamilton Beach Electric Kettle
-- 2 Servo 55 Motors
-- Arduino and Breadboard
+- Hamilton Beach Electric Kettle (40998)
+- 2 SunFounder 55g Metal Gear Digital RC Servo Motor High Torque (B01KZKOIZC)
+- Redboard Arduino Uno (DEV-13975)
+- HoodDeal Photo Light Sensitive Resistor Photoresistor Optoresistor 5mm (HD-1104)
+- Breadboard (PRT-12002 ROHS)
 - Toothpicks
 
 We had two separate models; TeaPot.01 and TeaPot.02 if you will. Our first model had all the physical properties made correctly to where the only thing that had to be altered was the code. For TeaPot.01 Our code had the issue of not being able to have the servo motors return to their start position. The motors would turn once and they didn't reset themselves after they were done turnnig the Tea Pot on. So, we moved onto TeaPot.02 to solving the issue for how to reset the motors to where they reset themselves and their position automatically. 
