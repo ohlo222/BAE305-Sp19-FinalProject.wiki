@@ -15,7 +15,11 @@ Could another test engineer replicate your tests?
 All test equipment specified (model numbers) and procedures fully described
 ## Materials
 - Hamilton Beach Electric Kettle
+
+We had two separate models; TeaPot.01 and TeaPot.02 if you will. Our first model had all the physical properties made correctly to where the only thing that had to be altered was the code. For TeaPot.01 Our code had the issue of not being able to have the servo motors return to their start position. The motors would turn once and they didn't reset themselves after they were done turnnig the Tea Pot on. So, we moved onto TeaPot.02 to solve this issue for how to reset the motors themselves to where the coding did not have to be altered. 
+
 # Design Decision Discussion (2 pts)
+
 Could competent engineer build on top of your design with modifications to provide different capabilities?
 Design decisions are described completely. This is an excellent reference design for this type of system
 
