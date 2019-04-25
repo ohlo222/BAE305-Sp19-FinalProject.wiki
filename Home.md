@@ -11,13 +11,14 @@ Could technician build your design based on this documentation?
 Engineering drawings, code, and assembly instructions are complete and correct
 
 ** Project **
-1) 
+1) For our design, we used our Arduino, two servo motors, a photo resistor, wires and two toothpicks to make the project work. We first began by creating a code that would allow our Arduino to control the two servo motors, based on the input it received from our photo resistor. When the Arduino received the proper reading, it would tell the two servo motors to rotate 180 degrees one time before stopping. These servo motors were placed about 2-3 inches apart, facing each other, and we glued two toothpicks between the motors to connect them. They were located about 2 inches away from the teapot, which starts once the button on the bottom of the teapot is pressed down. When the servo motors turned, the toothpicks would press down the button on the teapot, prompting it to start.
 
 ** Circuit Board **
 1) 
 
 ** Code **
-1)
+1) For the code, we used an if else statement to tell the Arduino if the photo resistor detected a value of 800 of greater to turn the servo motors on. Within that if statement, we used a counter to ensure the motors would only rotate once (rather than continuously pushing the button). We then set the delay to 18 hours so that the loop wouldn’t be ran again while it was still daylight outside. The else statement just told the motors to remain on low if the value was below 800, and it had a delay to check again every 5 minutes or so.
+*images of code*
 
 # Testing Description (1.5 pts)
 Could another test engineer replicate your tests?
