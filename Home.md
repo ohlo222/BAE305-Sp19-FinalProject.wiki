@@ -35,6 +35,12 @@ All test equipment specified (model numbers) and procedures fully described
 - Toothpicks
 - 4 AA Batteries
 
+## Procedure
+### Motors
+- In order to push the lever down, both of the motors had to be moving at the same time and angle in opposing directions. With the SunFounder motors only rotating from 0-180, additional testing and coding was required. 
+1) the 
+
+
 We had two separate models; TeaPot.01 and TeaPot.02 if you will. Our first model had all the physical properties made correctly to where the only thing that had to be altered was the code. For TeaPot.01 Our code had the issue of not being able to have the servo motors return to their start position. The motors would turn once and they didn't reset themselves after they were done turnnig the Tea Pot on. So, we moved onto TeaPot.02 to solving the issue for how to reset the motors to where they reset themselves and their position automatically. 
 
 # Design Decision Discussion (2 pts)
