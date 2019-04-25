@@ -4,7 +4,7 @@
 # Summary (.5 pts)
 Is the summary of appropriate length? Does it describe the project and results?
 
-For the final project, a teapot was designed that runs based on the input from a photosensor and time code. The goal of this is that it would be able to run in the morning when the sunlight entered the kitchen which would set off a pair of motors. These motors are what would push down the button to start heating up the water, just in time for the user to come down and fill their cup.
+For the final project, we had to design and build a functional system that had a receiving signal and transmitted response of sorts. So, a teapot was designed that runs based on the input from a photo-resistor and a time code. The goal of this is that it would be able to run in the morning when the sunlight entered the kitchen, which would set off a pair of motors. These motors are what would push down the button to start heating up the water, just in time for the user to come down and fill their cup for their morning tea.
 
 # Design Description (2 pts)
 Could technician build your design based on this documentation?
