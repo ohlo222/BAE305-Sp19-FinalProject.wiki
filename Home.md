@@ -47,7 +47,7 @@ We had two separate models; TeaPot.01 and TeaPot.02 if you will. Our first model
 Could competent engineer build on top of your design with modifications to provide different capabilities?
 Design decisions are described completely. This is an excellent reference design for this type of system
 
-Our design was fairly simple, and could definitely be replicated and improved upon. One way to do so would be to hotwire the electrical system that plugs into the wall, and attached a switch for a wireless starter that could be a remote of sorts.
+Our design was fairly simple, and could definitely be replicated and improved upon. One way to do so would be to hotwire the electrical system that plugs into the wall, and attached a switch for a wireless starter that could be a remote of sorts. The idea behind this would be that the user would be able to start the brewing process from anywhere with just the push of a button. Another potential idea for improvement would be to include a real time clock (RTC). This would have potential to run the system on its own at any specified hour. This would serve as either a backup system in the morning if there is some whether interference shielding the light from coming in the window, or it could serve an addition feature that could signify the water to boil at night when it otherwise would not.
 
 # Test Results Discussion (2 pts)
 Are the capabilities of the system described? Where would this design work? How well does it work? What are its limitations? What can it not do? (It is clear what the system can do, cannot do, and where it works best)
