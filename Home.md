@@ -25,10 +25,14 @@ All test equipment specified (model numbers) and procedures fully described
 ## Materials
 - Hamilton Beach Electric Kettle (40998)
 - 2 SunFounder 55g Metal Gear Digital RC Servo Motor High Torque (B01KZKOIZC)
-- Redboard Arduino Uno (DEV-13975)
+- Arduino Redboard (DEV-13975)
 - HoodDeal Photo Light Sensitive Resistor Photoresistor Optoresistor 5mm (HD-1104)
 - Breadboard (PRT-12002 ROHS)
+- Elegoo 120pcs Multicolored Dupont Wires (EL-CP-004)
+- Battery Holder - 4xAA to Barrel Jack Connector (PRT-09835)
+- E-Projects 10K Ohm Resistors, 1/4 W, 5% (A-0001-E09)
 - Toothpicks
+- 4 AA Batteries
 
 We had two separate models; TeaPot.01 and TeaPot.02 if you will. Our first model had all the physical properties made correctly to where the only thing that had to be altered was the code. For TeaPot.01 Our code had the issue of not being able to have the servo motors return to their start position. The motors would turn once and they didn't reset themselves after they were done turnnig the Tea Pot on. So, we moved onto TeaPot.02 to solving the issue for how to reset the motors to where they reset themselves and their position automatically. 
 
