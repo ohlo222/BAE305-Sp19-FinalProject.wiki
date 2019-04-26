@@ -20,7 +20,7 @@ For the final project, we had to design and build a functional system that had a
 
 ## Code Design
 <img width="1250" alt="final-code1" src="https://user-images.githubusercontent.com/46691734/56775028-3a735080-6793-11e9-9506-3e0b6c2b0e24.PNG">
-<img width="481" alt="final-code2" src="https://user-images.githubusercontent.com/46691734/56822864-5f61d500-6820-11e9-9b78-1b636cd417d9.PNG">
+<img width="1250" alt="final-code2" src="https://user-images.githubusercontent.com/46691734/56822864-5f61d500-6820-11e9-9b78-1b636cd417d9.PNG">
 
 1) For the code, we used an if else statement to tell the Arduino if the photo resistor detected a value of 800 of greater to turn the servo motors on. Within that if statement, we used a counter to ensure the motors would only rotate once and stop (rather than continuously pushing the button). We then set the delay to 18 hours so that the loop would not run again while it was still daylight outside, which would trigger the whole process. The else statement signaled the voltage being sent to the motors to be low, meaning they would not move, if the value read by the photo resistor was below 800. The final delay set the arduino to recheck the sensor values controlling the if else statement every 5 seconds.
 
