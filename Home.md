@@ -2,9 +2,7 @@
 
 # By: Olivia Lohre, Chrissy Witt and Spencer Givan
 # Summary (.5 pts)
-Is the summary of appropriate length? Does it describe the project and results?
-
-For the final project, we had to design and build a functional system that had a receiving signal and transmitted response, so a teapot was designed that runs based on the input from a photo-resistor and a time code. The goal of this is that it would be able to run in the morning when the sunlight entered the kitchen, the photo-resistor reads the light, which would set off a pair of motors. These motors are what would push down the button to start heating up the water, just in time for the user to come down and fill their cup for their morning tea.
+For the final project, we had to design and build a functional system that had a receiving signal and transmitted response, so a teapot was designed that runs based on the input from a photo-resistor and a time code. The goal of this is that it would be able to run in the morning when the sunlight entered the kitchen, the photo resistor reads the light, which would set off a pair of motors. These motors are what would push down the button to start heating up the water, just in time for the user to come down and fill their cup for their morning tea.
 
 # Design Description (2 pts)
 Could technician build your design based on this documentation?
@@ -18,9 +16,9 @@ Engineering drawings, code, and assembly instructions are complete and correct
 ## Circuit Design
 ![final-circuit](https://user-images.githubusercontent.com/46691734/56774563-3b0ae780-6791-11e9-8d40-30b18bd6a1cf.jpg)
 
-1) Staring with the motors, the connection cable includes 3 chords to be hooked up: the orange is the signal wire, the brown is the ground and the red is the power. Putting these into the breadboard both the ground and power should be put into their corresponding rails while both of the signal wires should be placed into two of the digital pins (pins 8 and 9 above). From the arduino, the 5V and ground should be connected to the breadboard.
+1) Staring with the motors, the connection cable includes 3 chords to be hooked up: the orange is the signal wire, the brown is the ground and the red is the power. Putting these into the breadboard both the ground and power should be put into their corresponding rails while both of the signal wires should be placed into two of the digital pins (pins 8 and 9 above). From the Arduino, the 5V and ground should be connected to the breadboard.
 2) The photo resistor should be connected as shown in the above circuit. Using the 10K ohm resistor, one end should be connected to the ground rail while the other end should be put in the same row as both the photo resistor and a connecting wire to analog pin A0. In a separate row, the photo resistor should be connected to the voltage rail.
-3) The batteries should be placed in their battery pack and put into a location near the circuit as it will be plugged into the arduino uno board to allow the motors to run without being plugged into the computer.
+3) The batteries should be placed in their battery pack and put into a location near the circuit as it will be plugged into the Arduino uno board to allow the motors to run without being plugged into the computer.
 
 ## Code Design
 <img width="1250" alt="final-code1" src="https://user-images.githubusercontent.com/46691734/56775028-3a735080-6793-11e9-9506-3e0b6c2b0e24.PNG">
@@ -44,14 +42,10 @@ All test equipment specified (model numbers) and procedures fully described
 
 ## Procedure
 ### Motors
-In order to push the lever down, both of the motors had to be moving at the same time and angle in opposing directions. With the SunFounder motors only rotating from 0-180, additional testing was required to be able to reverse the movement for 
-1) As following the code above,
-
+1) In order to push the lever down, both of the motors have to be moving at the same time and angle in opposing directions. With the SunFounder motors only rotating from 0-180, additional testing were required to be able to reverse the movement for one of the motors. Using the code above, there were a lot of challenges in regards to figuring out a way to reverse the action of the original motor. The solution found was an additional line in the code that subtracted the input angle from 180. With this, and more testing, we were able to agree on 110 degrees for the perfect angle of rotation.
 
 ### Photoresistor
-With the purpose of this component being to only allow the system to run when sunlight hits the board, testing was required to find a threshold to differentiate the light waves. The threshold we found in the serial monitor in Arduino for a darker setting was below the value 600, room light was around 640-770, and direct sunlight (or sunrise lighting) was above 800. We also found that if the photo-resistor was placed in the window where the sun could hit it best, the more accurate the readings are and the more likely the teapot would start 2 minutes after the official sunrise time.
-
-serial.print command 
+1) With the purpose of this component being to only allow the system to run when sunlight hits the board, testing was required to find a threshold to differentiate the light waves. The threshold we found in the serial monitor, using a serial.print command, in Arduino for a darker setting was below the value 600, room light was around 640-770, and direct sunlight (or sunrise lighting) was above 800. We also found that if the photo-resistor was placed in the window where the sun could hit it best, the more accurate the readings are and the more likely the teapot would start 2 minutes after the official sunrise time.
 
 # Design Decision Discussion (2 pts)
 Could competent engineer build on top of your design with modifications to provide different capabilities?
