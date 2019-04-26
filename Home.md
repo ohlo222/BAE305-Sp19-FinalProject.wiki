@@ -4,20 +4,23 @@
 # Summary (.5 pts)
 Is the summary of appropriate length? Does it describe the project and results?
 
-For the final project, we had to design and build a functional system that had a receiving signal and transmitted response of sorts. So, a teapot was designed that runs based on the input from a photo-resistor and a time code. The goal of this is that it would be able to run in the morning when the sunlight entered the kitchen, the photo-resistor reads the light, which would set off a pair of motors. These motors are what would push down the button to start heating up the water, just in time for the user to come down and fill their cup for their morning tea.
+For the final project, we had to design and build a functional system that had a receiving signal and transmitted response, so a teapot was designed that runs based on the input from a photo-resistor and a time code. The goal of this is that it would be able to run in the morning when the sunlight entered the kitchen, the photo-resistor reads the light, which would set off a pair of motors. These motors are what would push down the button to start heating up the water, just in time for the user to come down and fill their cup for their morning tea.
 
 # Design Description (2 pts)
 Could technician build your design based on this documentation?
 Engineering drawings, code, and assembly instructions are complete and correct
 
+## Project Design
 ![final-project](https://user-images.githubusercontent.com/46691734/56774721-f16ecc80-6791-11e9-96fe-205365251573.jpg)
 
 1) For our design, we used our Arduino, two servo motors, a photo resistor, wires and two toothpicks to make the project work. We first began by creating a code that would allow our Arduino to control the two servo motors, based on the input it received from our photo resistor. When the Arduino received the proper reading, it would tell the two servo motors to rotate 180 degrees one time before stopping. These servo motors were placed about 2-3 inches apart, facing each other, and we glued two toothpicks between the motors to connect them. They were located about 2 inches away from the teapot, which starts once the button on the bottom of the teapot is pressed down. When the servo motors turned, the toothpicks would press down the button on the teapot, prompting it to start.
 
+## Circuit Design
 ![final-circuit](https://user-images.githubusercontent.com/46691734/56774563-3b0ae780-6791-11e9-8d40-30b18bd6a1cf.jpg)
 
 1) 
 
+## Code Design
 <img width="1250" alt="final-code1" src="https://user-images.githubusercontent.com/46691734/56775028-3a735080-6793-11e9-9506-3e0b6c2b0e24.PNG">
 
 1) For the code, we used an if else statement to tell the Arduino if the photo resistor detected a value of 800 of greater to turn the servo motors on. Within that if statement, we used a counter to ensure the motors would only rotate once (rather than continuously pushing the button). We then set the delay to 18 hours so that the loop wouldn’t be ran again while it was still daylight outside. The else statement just told the motors to remain on low if the value was below 800, and it had a delay to check again every 5 minutes or so.
