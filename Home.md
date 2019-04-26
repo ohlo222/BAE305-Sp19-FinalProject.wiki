@@ -68,9 +68,4 @@ This system is able to take the reading of a sun ray through the use of a photor
 Were the test results described correctly? Were the proper tests performed to measure system capabilities?
 Proper tests were conducted and results clearly documented
 
-Here goes my best BS
-
-We conducted nearly 50 tests involving light sensitivity and motor position. For the lighting tests, we mainly used a light from our phone, room lighting, and used the window in my dorm room for the sunrise position. The conclusion we cam to was when the photoresistor read more than a value of 800, it initiated the motors to turn. For the motor position we had to try separate values, and the one position we came to was that the motors can turn around 120 degrees.
-
-honestly dont know if this is a section but lmk what you think. i just copied everything over from the rubric.
-
+We conducted nearly 50 tests involving light sensitivity and motor position. For the lighting tests, we mainly used a light from our phone, room lighting, and used the window in my dorm room for the sunrise position. The conclusion we came to was when the photo resistor read more than a value of 800, the circuit initiated the motors to turn. For the motor position we had to try several values, and the final position we decided on was a 110 degree turn.
