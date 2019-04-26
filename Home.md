@@ -18,13 +18,14 @@ Engineering drawings, code, and assembly instructions are complete and correct
 ## Circuit Design
 ![final-circuit](https://user-images.githubusercontent.com/46691734/56774563-3b0ae780-6791-11e9-8d40-30b18bd6a1cf.jpg)
 
-1) 
+1) Staring with the motors, the connection cable includes 3 chords to be hooked up: the orange is the signal wire, the brown is the ground and the red is the power. Putting these into the breadboard both the ground and power should be put into their corresponding rails while both of the signal wires should be placed into two of the digital pins (pins 8 and 9 above). From the arduino, the 5V and ground should be connected to the breadboard.
+2) The photo resistor should be connected as shown in the above circuit. Using the 10K ohm resistor, one end should be connected to the ground rail while the other end should be put in the same row as both the photo resistor and a connecting wire to analog pin A0. In a separate row, the photo resistor should be connected to the voltage rail.
+3) The batteries should be placed in their battery pack and put into a location near the circuit as it will be plugged into the arduino uno board to allow the motors to run without being plugged into the computer.
 
 ## Code Design
 <img width="1250" alt="final-code1" src="https://user-images.githubusercontent.com/46691734/56775028-3a735080-6793-11e9-9506-3e0b6c2b0e24.PNG">
 
-1) For the code, we used an if else statement to tell the Arduino if the photo resistor detected a value of 800 of greater to turn the servo motors on. Within that if statement, we used a counter to ensure the motors would only rotate once (rather than continuously pushing the button). We then set the delay to 18 hours so that the loop wouldn’t be ran again while it was still daylight outside. The else statement just told the motors to remain on low if the value was below 800, and it had a delay to check again every 5 minutes or so.
-*images of code*
+1) For the code, we used an if else statement to tell the Arduino if the photo resistor detected a value of 800 of greater to turn the servo motors on. Within that if statement, we used a counter to ensure the motors would only rotate once and stop (rather than continuously pushing the button). We then set the delay to 18 hours so that the loop would not run again while it was still daylight outside, which would trigger the whole process. The else statement signaled the voltage being sent to the motors to be low, meaning they would not move, if the value read by the photo resistor was below 800. The final delay set the arduino to recheck the sensor values controlling the if else statement every 5 seconds.
 
 # Testing Description (1.5 pts)
 Could another test engineer replicate your tests?
